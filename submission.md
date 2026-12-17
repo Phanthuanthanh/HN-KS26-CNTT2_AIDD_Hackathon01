@@ -1,8 +1,8 @@
 # PHIẾU NỘP BÀI – HACKATHON 01 (150 PHÚT)
 
 - **Mã đề:** 01
-- **Họ và tên:** (Điền họ và tên của bạn)
-- **Lớp:** HN-KS26-CNTT2
+- **Họ và tên:** Phan Thuận Thành
+- **Lớp:** HN-KS24-CNTT2
 - **Link repository GitHub:** https://github.com/Phanthuanthanh/HN-KS26-CNTT2_AIDD_Hackathon01
 - **Hệ điều hành:** Windows
 - **Phiên bản Java, Gradle, Node:** Java 17.0.12, Gradle 8.14.6, Node v22.19.0 (npm 10.9.3)
