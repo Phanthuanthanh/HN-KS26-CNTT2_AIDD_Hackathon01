@@ -12,7 +12,22 @@ CREATE TABLE stays (
   check_in_date DATE NOT NULL,
   nights INT NOT NULL,
   total_price INT NOT NULL,
-  status VARCHAR(20) NOT NULL DEFAULT 'BOOKED'
+  status VARCHAR(20) NOT NULL DEFAULT 'BOOKED',
+  reschedule_count INT NOT NULL DEFAULT 0,
+  total_fee INT NOT NULL DEFAULT 0,
+  discount INT NOT NULL DEFAULT 0,
+  final_amount INT NOT NULL DEFAULT 0
+);
+
+CREATE TABLE reschedule_logs (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  stay_id BIGINT NOT NULL,
+  old_date DATE NOT NULL,
+  new_date DATE NOT NULL,
+  days_before INT NOT NULL,
+  fee INT NOT NULL,
+  rescheduled_at DATE NOT NULL,
+  CONSTRAINT fk_reschedule_stay FOREIGN KEY (stay_id) REFERENCES stays(id)
 );
 
 -- Default system date (PAWCARE_TODAY): 2026-12-20
