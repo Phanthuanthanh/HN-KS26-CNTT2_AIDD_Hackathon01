@@ -1,6 +1,6 @@
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  max-width: 1080px;
+  max-width: 1200px;
   margin: 24px auto;
   padding: 0 16px;
   color: #1e293b;
@@ -22,8 +22,10 @@ h1 { color: #b91c1c; margin-bottom: 4px; }
 }
 .filter-row {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 12px;
+  align-items: center;
 }
 input, select, button {
   padding: 8px 10px;
@@ -38,10 +40,54 @@ button {
   cursor: pointer;
   font-weight: 600;
 }
-button.secondary { background: #475569; margin-right: 4px; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+button.secondary { background: #475569; }
+button.ok-btn { background: #15803d; }
+button.small-btn { padding: 4px 8px; font-size: 12px; }
+.table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
 th, td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }
-th { background: #f1f5f9; }
+th { background: #f1f5f9; white-space: nowrap; }
+.actions-cell { display: flex; gap: 4px; flex-wrap: wrap; }
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge-booked { background: #dbeafe; color: #1d4ed8; }
+.badge-cancelled { background: #fee2e2; color: #991b1b; }
+.badge-completed { background: #dcfce7; color: #166534; }
+.inline-panel {
+  margin-top: 14px;
+  padding: 12px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+.inline-inputs { margin-top: 8px; margin-bottom: 0; }
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+.muted { color: #64748b; font-size: 13px; }
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.report-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+}
+.report-box h4 { margin: 0 0 8px 0; }
+.report-box p { margin: 4px 0; font-size: 14px; }
 .banner { padding: 10px; border-radius: 6px; margin-bottom: 12px; }
 .banner.ok { background: #dcfce7; color: #166534; }
 .banner.err { background: #fee2e2; color: #991b1b; }
